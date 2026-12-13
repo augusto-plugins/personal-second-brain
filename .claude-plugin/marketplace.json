@@ -11,7 +11,7 @@
       "name": "personal-second-brain",
       "displayName": "Personal Second Brain by Augusto",
       "source": "./plugins/personal-second-brain",
-      "version": "2.5.1",
+      "version": "2.5.2",
       "description": "Your second brain, end to end, with Claude: start one from scratch or from your existing notes, keep it well-organized, and put it to work with guided activation, scheduled capture from your tools, dashboards, a daily brief, evening wrap, inbox triage, action list, open-thread tracking, weekly review, meeting capture and on-demand briefs. Share safe slices with people you name, and connect the slices they share with you.",
       "category": "productivity",
       "author": {

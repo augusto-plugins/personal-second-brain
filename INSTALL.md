@@ -61,7 +61,7 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 
 ## For Claude Code users
 
-If you installed with A, Claude Code picks up the plugin from your Claude account the next time you start it.
+If you installed in Claude Desktop as above and you sign in to Claude Code with the same account, Claude Code picks up the plugin the next time you start it.
 
 Using only Claude Code? In a terminal:
 

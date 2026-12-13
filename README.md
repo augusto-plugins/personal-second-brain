@@ -1,41 +1,74 @@
 <!-- This file is replaced at every release. Edit the source copy, not this one. -->
 
-# Personal Second Brain by Augusto
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="Personal Second Brain by Augusto. Your second brain, put to work." width="100%">
+  </picture>
+</p>
 
-**Build your own second brain and put it to work, with Claude.** By Augusto Digital.
+# Personal Second Brain
 
-One plugin, **Personal Second Brain**:
+**A second brain that works for you, and for the people who count on you.** Free, open source, and built for Claude.
 
-| Part | What it does |
-|---|---|
-| **Build and organize** | Sets up your brain from nothing or from the notes you already have, keeps it organized, and shares safe slices of it with people you name. |
-| **Run it day to day** | Runs your brain day to day: a morning brief, an evening wrap, inbox triage, your action list, open threads, a weekly review, meeting capture, and "what's happening with X" briefs. |
+Most notes apps stop at storing things. Personal Second Brain puts your notes to work. Every morning Claude reads your brain and tells you what matters today. Every evening it closes the loops. In between, it files your meetings, sorts your inbox, and keeps one ranked list of what you owe and to whom, so nothing slips and the people relying on you are never left waiting.
 
 Your brain is a folder of plain text notes on your own computer. You own it. Nothing leaves your computer unless you set up sharing yourself.
 
-## Install in Claude Desktop
+## What it does for you
 
-You need the Claude desktop app on a paid plan (Pro, Max, Team or Enterprise).
+| When | What Claude does |
+|---|---|
+| **Morning** | Builds your daily brief: today's priorities, decisions due, projects going stale, follow-ups that are aging. |
+| **During the day** | Captures meetings from a transcript or rough notes. Sorts your inbox into the right project or area. Answers "what's happening with Harborline?" from your own notes. |
+| **Evening** | Wraps the day: decisions made, follow-ups owed, quick captures, and a prompt to reflect. |
+| **Friday** | Runs your weekly review across the week's notes, meetings and open loops. |
+| **Always** | Keeps your action list ranked, your open threads aged, and your dashboards current. |
 
-1. Open the Claude desktop app. Click **Customize** in the left sidebar, then **Plugins**.
-2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Enter `augusto-plugins/personal-second-brain`. Leave **Sync automatically** switched on and click **Sync**. If Claude asks, choose **Connect GitHub** and sign in.
-4. Click **Add** next to **Personal Second Brain**.
-5. Claude shows **This plugin includes local MCP servers** and warns that installing grants access to your computer. That is the sharing engine, and it runs only on your computer. Click **Continue**.
-6. Make an empty folder for your brain. In Claude, open **Cowork**, connect that folder, and say: **"Help me set up a second brain."**
+## What it does for your people
 
-**Updates.** New versions come through Claude, but not always right away. To check now: **Customize**, then **Plugins**, then **Add**, then **Manage marketplaces**, open the menu next to `personal-second-brain`, and choose **Check for updates**.
+A brain gets more valuable when the right people can see the right slice of it. Personal Second Brain can publish a safe, redacted slice of your brain to someone you name, say Mary on your team, and keep it fresh. She sees what she needs to move work forward. You decide what is shared, and everything else stays private. When someone shares a slice with you, the plugin files it beside your own notes, clearly separate.
 
-The full guide, your first day and Claude Code included: [INSTALL.md](INSTALL.md).
+Sharing is optional. Start with a brain that only you use, and add people when you are ready.
 
-Teaching a class or coaching with it? See the [Trainer Guide](TRAINER-GUIDE.md).
+## Install
 
-## Help
+You need the Claude desktop app on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
 
-Something broken or confusing? Email [support@augustodigital.com](mailto:support@augustodigital.com). Free lessons and help for teams: [augusto.digital](https://augusto.digital).
+1. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
+2. Enter `augusto-plugins/personal-second-brain`. Leave **Sync automatically** on and click **Sync**.
+3. Click **Add** next to **Personal Second Brain**.
+4. Claude shows **This plugin includes local MCP servers**. That is the sharing engine, and it runs only on your computer. Click **Continue**.
+
+**In Claude Code:**
+
+```
+/plugin marketplace add augusto-plugins/personal-second-brain
+/plugin install personal-second-brain@personal-brain
+```
+
+New versions come to you through Claude. The full steps, including how to check for updates, are in [INSTALL.md](INSTALL.md).
+
+## Get started in 15 minutes
+
+1. Make an empty folder for your brain, for example `Documents/Personal Brain`.
+2. In Claude, open **Cowork** and connect that folder.
+3. Say: **"Help me set up a second brain."** Claude asks four short questions and builds the structure.
+4. Say: **"Activate my brain."** Claude walks you through the parts that make it yours: one area for each business plus one for your personal life, what matters in each, your schedule and your dashboards. Pause and pick it back up whenever you like.
+5. Tomorrow morning, say: **"Give me my daily brief."**
+
+Already have a folder full of notes? Connect it and say **"Convert my notes into a second brain."** Nothing is deleted. Claude proposes a plan and moves files only after you agree.
+
+## Put it to work for a team or a class
+
+Teaching with it or coaching a group? The [Trainer Guide](TRAINER-GUIDE.md) has what you need. Want a brain your whole organization shares, governed and in the cloud? That is what Augusto builds. See [augusto.digital](https://augusto.digital).
+
+## Support
+
+Questions, or something not working? Email [support@augustodigital.com](mailto:support@augustodigital.com).
 
 ## License
 
-MIT; see [LICENSE](LICENSE). The Augusto name and logo are trademarks of Augusto Digital LLC and are not covered by the license; see [NOTICE](NOTICE).
+MIT. See [LICENSE](LICENSE). The Augusto name and logo are trademarks of Augusto Digital LLC and are not covered by the license. See [NOTICE](NOTICE).
 
-Made by [Augusto Digital](https://augusto.digital). Created by [Brian Anderson](https://www.linkedin.com/in/brian-s-anderson).
+Made by [Augusto Digital](https://augusto.digital), the AI Activation Partner. Put AI to work for your people. Created by [Brian Anderson](https://www.linkedin.com/in/brian-s-anderson).

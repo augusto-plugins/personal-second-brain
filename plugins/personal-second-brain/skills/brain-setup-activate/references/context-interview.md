@@ -88,6 +88,6 @@ Never record health, family or other private details about someone else.
 
 When the owner asks to draft context from their tools, read the backfilled
 meeting notes for that domain and draft each answer with the note it came
-from, for example "What matters now: renewal with Fleetwood (from 3
+from, for example "What matters now: renewal with Northwind (from 3
 meetings, most recent Oct 21)". Present the draft; write only what the owner
 confirms or edits.
