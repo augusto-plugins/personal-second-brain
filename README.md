@@ -35,31 +35,38 @@ Sharing is optional. Start with a brain that only you use, and add people when y
 
 You need the Claude desktop app on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
 
-Install from a marketplace you control, not straight from this repository. There are two ways to do that.
+1. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
+2. Enter `augusto-plugins/personal-second-brain`. Leave **Sync automatically** on and click **Sync**.
+3. Click **Add** next to **Personal Second Brain**.
+4. Claude shows **This plugin includes local MCP servers**. That is the sharing engine, and it runs only on your computer. Click **Continue**.
 
-**Option 1: make your own private copy of this marketplace.** This is the easiest path if you do not run a marketplace yet.
+**In Claude Code:**
 
-1. On GitHub, go to [github.com/new/import](https://github.com/new/import). Paste `https://github.com/augusto-plugins/personal-second-brain` as the source, pick your account, name it `personal-second-brain`, choose **Private**, and click **Begin import**. (Use a copy, not a fork. GitHub does not let a fork of a public repository be private.)
-2. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Enter your copy, for example `your-account/personal-second-brain`. Leave **Sync automatically** on and click **Sync**. If Claude asks, choose **Connect GitHub** and sign in so it can read your private repository.
-4. Click **Add** next to **Personal Second Brain**.
-5. Claude shows **This plugin includes local MCP servers**. That is the sharing engine, and it runs only on your computer. Click **Continue**.
-
-**Option 2: add the plugin to a marketplace you already run.** Add this entry to the `plugins` list in your marketplace's `.claude-plugin/marketplace.json`, then sync your marketplace in Claude and click **Add** next to **Personal Second Brain**:
-
-```json
-{
-  "name": "personal-second-brain",
-  "source": {
-    "source": "git-subdir",
-    "url": "augusto-plugins/personal-second-brain",
-    "path": "plugins/personal-second-brain"
-  },
-  "description": "Personal Second Brain by Augusto: build your own second brain and put it to work."
-}
+```
+/plugin marketplace add augusto-plugins/personal-second-brain
+/plugin install personal-second-brain@personal-brain
 ```
 
-Either way, the plugin is listed in a marketplace you own. [INSTALL.md](INSTALL.md) has the full steps, Claude Code commands, and how to take updates.
+### Prefer your own marketplace?
+
+If you want to control which version you run, or you install plugins for a team, install from a marketplace you own instead. Two ways:
+
+- **Make a private copy of this marketplace.** Import this repository into your GitHub account at [github.com/new/import](https://github.com/new/import) and choose **Private** (a fork of a public repository cannot be private). Then add your copy, for example `your-account/personal-second-brain`, in step 2 above.
+- **Add the plugin to a marketplace you already run.** Add this entry to the `plugins` list in your `.claude-plugin/marketplace.json`:
+
+  ```json
+  {
+    "name": "personal-second-brain",
+    "source": {
+      "source": "git-subdir",
+      "url": "augusto-plugins/personal-second-brain",
+      "path": "plugins/personal-second-brain"
+    },
+    "description": "Personal Second Brain by Augusto: build your own second brain and put it to work."
+  }
+  ```
+
+The full steps, including how to take updates each way, are in [INSTALL.md](INSTALL.md).
 
 ## Get started in 15 minutes
 
