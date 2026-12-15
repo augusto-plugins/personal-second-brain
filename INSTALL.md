@@ -20,12 +20,40 @@ Your brain is a folder of plain text notes on your own computer. You own it. Not
 
 ## Install the plugin (once)
 
-Personal Second Brain installs from a public marketplace, so new versions come to you through Claude.
+Install Personal Second Brain from a marketplace you control, not straight from Augusto's repository. Pick one of the two ways below.
 
-1. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
-2. Enter `augusto-plugins/personal-second-brain`. Leave **Sync automatically** switched on (it starts on), then click **Sync**. If Claude asks, choose **Connect GitHub** and sign in.
-3. Click **Add** next to **Personal Second Brain**.
-4. Claude shows **This plugin includes local MCP servers** and warns that installing grants access to your computer. That is the sharing engine, and it runs only on your computer. Click **Continue**.
+### Option 1: make your own private copy of the marketplace
+
+Best if you do not run a plugin marketplace yet.
+
+1. Make the copy. On GitHub, go to [github.com/new/import](https://github.com/new/import). Paste `https://github.com/augusto-plugins/personal-second-brain` as the source, pick your account as the owner, name it `personal-second-brain`, choose **Private**, and click **Begin import**. Use a copy, not a fork: GitHub does not let a fork of a public repository be private.
+   - Prefer a terminal? `git clone --bare https://github.com/augusto-plugins/personal-second-brain.git`, create an empty private repository in your account, then run `git push --mirror` from inside the cloned folder to your new repository's URL.
+2. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Enter your copy, for example `your-account/personal-second-brain`. Leave **Sync automatically** switched on (it starts on), then click **Sync**. If Claude asks, choose **Connect GitHub** and sign in, so Claude can read your private repository.
+4. Click **Add** next to **Personal Second Brain**.
+5. Claude shows **This plugin includes local MCP servers** and warns that installing grants access to your computer. That is the sharing engine, and it runs only on your computer. Click **Continue**.
+
+### Option 2: add the plugin to a marketplace you already run
+
+Best if your team already has its own plugin marketplace.
+
+1. Open your marketplace's `.claude-plugin/marketplace.json` and add this entry to its `plugins` list:
+
+   ```json
+   {
+     "name": "personal-second-brain",
+     "source": {
+       "source": "git-subdir",
+       "url": "augusto-plugins/personal-second-brain",
+       "path": "plugins/personal-second-brain"
+     },
+     "description": "Personal Second Brain by Augusto: build your own second brain and put it to work."
+   }
+   ```
+
+   To hold everyone on one version until you choose to move, add a `"ref"` with a release tag or a `"sha"` with a commit to the `source` object.
+2. Commit and push the change, then sync your marketplace in Claude (**Customize**, **Plugins**, **Add**, **Manage marketplaces**, then **Check for updates** in its menu).
+3. Click **Add** next to **Personal Second Brain**, and click **Continue** when Claude shows **This plugin includes local MCP servers**.
 
 ## Set up your brain (about 15 minutes)
 
@@ -50,7 +78,9 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 
 ## Updating
 
-- New versions come through Claude, but not always right away. To check now, go to **Customize**, then **Plugins**, then **Add**, then **Manage marketplaces**, open the menu next to `personal-second-brain`, and choose **Check for updates**.
+- **Your own copy (Option 1):** your copy stays on the version you copied until you bring in a new one. To update, open a terminal in a clone of your copy and run `git pull https://github.com/augusto-plugins/personal-second-brain.git main`, then `git push`. Claude picks up the new version the next time your marketplace syncs.
+- **Your own marketplace (Option 2):** without a `ref` or `sha`, new versions arrive when your marketplace syncs. With one, change it to the new release and push.
+- To check now, go to **Customize**, then **Plugins**, then **Add**, then **Manage marketplaces**, open the menu next to your marketplace, and choose **Check for updates**.
 - Had Personal Second Brain Builder and Operator from before version 2.0.0? Claude removes them when it picks up 2.0.0: click **Add** next to **Personal Second Brain** to install the one that replaces them. Your notes are not touched.
 
 ## Help
@@ -63,10 +93,12 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 
 If you installed in Claude Desktop as above and you sign in to Claude Code with the same account, Claude Code picks up the plugin the next time you start it.
 
-Using only Claude Code? In a terminal:
+Using only Claude Code? With your private copy from Option 1, run in a terminal:
 
-    claude plugin marketplace add augusto-plugins/personal-second-brain
+    claude plugin marketplace add your-account/personal-second-brain
     claude plugin install personal-second-brain@personal-brain
+
+Claude Code reads a private repository with the git sign-in you already use for GitHub. With your own marketplace from Option 2, install with `claude plugin install personal-second-brain@<your-marketplace-name>`.
 
 The same phrases work in Claude Code. To run them on a schedule there, use the Code tab's **Routines** instead of Cowork scheduled tasks: **Routines**, **New routine**, **Local**, your brain folder as the working folder, the phrase as the instructions, schedule **Weekdays**. Choose **Local**: a cloud routine cannot see a folder on your computer.
 
