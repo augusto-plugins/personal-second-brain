@@ -159,7 +159,7 @@ What a working brain looks like in the log: a daily brief most weekdays, an inbo
 - **You** are the first stop for class questions: how to use a routine, what to put in the Inbox, how to read the brief.
 - **support@augustodigital.com** is the place for something broken or confusing in the plugin itself. Include the receipt line, the plugin version, what the attendee said to Claude and what Claude said back. Never send an attendee's notes.
 - **New releases** reach attendees who installed from the marketplace through Claude. Notes are never touched by an update.
-- When an attendee wants more than the plugin provides, such as a brain their whole team shares, Augusto builds those, and helps with activation for a person or a company: [augusto.digital/start](https://augusto.digital/start).
+- When an attendee wants more than the plugin provides, such as a brain their whole team shares, Augusto builds those: [augusto.digital](https://augusto.digital).
 
 ## What the tools do, in one line each
 
@@ -230,4 +230,4 @@ If you want a hand setting this up for yourself, or putting AI to work across yo
 
 ---
 
-Personal Second Brain is made by Augusto Digital, the AI Activation Partner for mid-market companies. We use these tools to run our own brains, and we build company brains for the organizations we work with. Want help activating it? [augusto.digital/start](https://augusto.digital/start)
+Personal Second Brain is made by Augusto Digital, the AI Activation Partner for mid-market companies. We use these tools to run our own brains, and we build company brains for the organizations we work with. augusto.digital

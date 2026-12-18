@@ -64,7 +64,6 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 ## Help
 
 - Something broken or confusing: email support@augustodigital.com.
-- Want help activating it for yourself or your company: [augusto.digital/start](https://augusto.digital/start).
 - Free lessons and help for teams: augusto.digital.
 - Your brain keeps a one-line log of each routine you run, in `Dashboards/Usage.md`. Nothing is sent anywhere.
 

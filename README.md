@@ -51,10 +51,6 @@ A brain gets more valuable when the right people can see the right slice of it. 
 
 Sharing is optional. Start with a brain that only you use, and add people when you are ready.
 
-## Want help activating it?
-
-If you want a hand setting this up for yourself, or putting AI to work across your company, [start here](https://augusto.digital/start).
-
 ## Install
 
 You need the Claude desktop app on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
