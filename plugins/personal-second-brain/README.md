@@ -5,7 +5,8 @@ Build your own second brain and put it to work, with Claude. One plugin, with
 day, and sharing redacted slices of it with people you name.
 
 Start with the guide. Say **"What can you do?"** and it tells you in plain words
-what fits and what to do next. You can give it a name when you set up.
+what fits and what to do next. Give it a name when you set up, like Sage or
+Penny. A guide with a name gets used more.
 
 Your brain is a folder of plain text notes on your own computer, and you own
 it. It works best in Cowork or Claude Code, where Claude can read and write
@@ -22,7 +23,7 @@ The front door. Ask it anything.
 
 | Skill | What it does |
 |---|---|
-| `brain-guide` | Answers "what can you do?" and "what should I do next?" in plain words, points to the right skill or helper for what the owner wants, and suggests the next routine. Introduces itself by the name the owner gave it during setup. Read only, except for saving that name. |
+| `brain-guide` | The owner's personal assistant for the brain. Answers "what can you do?" and "what should I do next?" in plain words, runs the right skill or helper when the owner asks for something, and suggests the next routine. Introduces itself by the name the owner gave it, and encourages a name if there is none. Writes nothing itself except that name. |
 
 ### Set up
 
@@ -195,6 +196,10 @@ One optional exception: if the owner has added a company training portal as a
 connector, and it offers a `personal-second-brain__record_signal` tool, nine
 routines report that they finished. They send only the skill's name and the
 time, never anything from the brain. Without that connector, nothing is sent.
+
+## Want help activating it?
+
+If you want a hand setting this up for yourself, or putting AI to work across your company, [start here](https://augusto.digital/start).
 
 ## License and credits
 

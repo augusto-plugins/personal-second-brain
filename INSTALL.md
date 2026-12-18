@@ -50,7 +50,7 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 
 ## Your guide and your agents
 
-- Not sure where to start, or what to do next? Say: **"What can you do?"** Your guide answers in plain words, points you to the right routine, and suggests one next step. If you named it during setup, it answers to that name. If you did not, it offers once to take a name.
+- Not sure where to start, or what to do next? Say: **"What can you do?"** Your guide answers in plain words, points you to the right routine, and suggests one next step. Give it a name during setup, like Sage or Penny. A guide with a name gets used more, and it answers to that name. If you skip it, the guide offers once to take a name.
 - Five agents work on their own and report back: a **capturer** that pulls in new meetings, email and saved messages; a **thread keeper** that keeps your open loops and to-do list ranked; a **gardener** that writes a weekly cleanup plan and waits for your yes; an **advisor** that runs one seat of your advisory bench; and a **pulse** that refreshes the note on a person, company or project. None of them sends or posts anything for you.
 - Ask your guide to start one, for example **"Tidy my brain"** for the gardener or **"Capture from my tools"** for the capturer. Agents can run on a schedule too.
 - The capturer and the gardener write into your notes. Try them once on a small test folder before you let them run on their own.
@@ -64,6 +64,7 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 ## Help
 
 - Something broken or confusing: email support@augustodigital.com.
+- Want help activating it for yourself or your company: [augusto.digital/start](https://augusto.digital/start).
 - Free lessons and help for teams: augusto.digital.
 - Your brain keeps a one-line log of each routine you run, in `Dashboards/Usage.md`. Nothing is sent anywhere.
 
@@ -122,6 +123,10 @@ Using only Claude Code? In a terminal:
 With your own marketplace, use your repository in the first command and your marketplace's name after the `@`. Claude Code reads a private repository with the git sign-in you already use for GitHub.
 
 The same phrases work in Claude Code. To run them on a schedule there, use the Code tab's **Routines** instead of Cowork scheduled tasks: **Routines**, **New routine**, **Local**, your brain folder as the working folder, the phrase as the instructions, schedule **Weekdays**. Choose **Local**: a cloud routine cannot see a folder on your computer.
+
+## Want help activating it?
+
+If you want a hand setting this up for yourself, or putting AI to work across your company, [start here](https://augusto.digital/start).
 
 ---
 

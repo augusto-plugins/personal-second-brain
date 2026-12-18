@@ -27,7 +27,7 @@ Your brain is a folder of plain text notes on your own computer. You own it. Not
 
 ## Start with your guide
 
-Not sure what to do next? Ask: **"What can you do?"** Your guide tells you in plain words what your brain can do, points you to the right routine for what you want, and suggests what to do next based on what is already set up. When you set up your brain, Claude asks if you want to give your guide a name, like Sage or Penny. Skip it if you would rather not; you can name it later.
+Not sure what to do next? Ask: **"What can you do?"** Your guide tells you in plain words what your brain can do, points you to the right routine for what you want, and suggests what to do next based on what is already set up. **Give your guide a name.** When you set up your brain, Claude asks what you want to call it, like Sage or Penny. A guide with a name gets used more, because it feels like someone you can ask. You can skip it and name it later.
 
 ## Helpers that work on their own
 
@@ -43,11 +43,17 @@ Besides the routines you ask for, five agents do background work and report back
 
 Ask your guide to start one, or put it on a schedule. Try the capturer and the gardener on a small test folder first, because they write into your notes.
 
+Want the full list? The [plugin README](https://github.com/augusto-plugins/personal-second-brain/tree/main/plugins/personal-second-brain) explains every skill and agent, with the phrases that start each one.
+
 ## What it does for your people
 
 A brain gets more valuable when the right people can see the right slice of it. Personal Second Brain can publish a safe, redacted slice of your brain to someone you name, say Mary on your team, and keep it fresh. She sees what she needs to move work forward. You decide what is shared, and everything else stays private. When someone shares a slice with you, the plugin files it beside your own notes, clearly separate.
 
 Sharing is optional. Start with a brain that only you use, and add people when you are ready.
+
+## Want help activating it?
+
+If you want a hand setting this up for yourself, or putting AI to work across your company, [start here](https://augusto.digital/start).
 
 ## Install
 
