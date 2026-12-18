@@ -1,8 +1,11 @@
 # Personal Second Brain
 
-Build your own second brain and put it to work, with Claude. One plugin, eighteen
-skills: setting up and organizing the brain, running it day to day, and sharing
-redacted slices of it with people you name.
+Build your own second brain and put it to work, with Claude. One plugin, with
+22 skills and 5 agents: setting up and organizing the brain, running it day to
+day, and sharing redacted slices of it with people you name.
+
+Start with the guide. Say **"What can you do?"** and it tells you in plain words
+what fits and what to do next. You can give it a name when you set up.
 
 Your brain is a folder of plain text notes on your own computer, and you own
 it. It works best in Cowork or Claude Code, where Claude can read and write
@@ -12,6 +15,14 @@ builds, the brief (brain-ask-topic) can read it alongside your own notes.
 ## Skills
 
 Every skill is named `brain-<function>-<thing>`, so any skill list groups by function. The phrases you say do not depend on the names.
+
+### Guide
+
+The front door. Ask it anything.
+
+| Skill | What it does |
+|---|---|
+| `brain-guide` | Answers "what can you do?" and "what should I do next?" in plain words, points to the right skill or helper for what the owner wants, and suggests the next routine. Introduces itself by the name the owner gave it during setup. Read only, except for saving that name. |
 
 ### Set up
 
@@ -89,6 +100,18 @@ What the other skills stand on: the rules of a well-formed brain, and the map ev
 |---|---|
 | `brain-core-rules` | The structural conventions of a well-formed brain: PARA folders, folder-per-project, frontmatter, naming and linking discipline. |
 | `brain-core-map` | Discovers the structure of a second brain vault before doing any work in it: where the inbox, projects, areas, resources, archive, daily notes, dashboards, and templates live, and what the owner's operator settings say. |
+
+## Agents
+
+Five agents run the work that belongs on a schedule or in parallel. Each one wraps skills above, writes only inside your vault, and never sends, posts or replies for you.
+
+| Agent | What it does |
+|---|---|
+| `brain-capturer` | Runs `brain-capture-sources` on a schedule. Brings new meetings, labeled email, saved Slack messages and followed CRM records into the brain, read only, never twice. |
+| `brain-thread-keeper` | Runs `brain-track-threads` then `brain-track-actions` daily. Ages open loops, escalates at 14 days, lapses at 21, and re-ranks the to-do list. Never checks off a task for you. |
+| `brain-gardener` | Weekly sweep for stale projects, orphan stubs, old snapshots and broken links. Writes one plan table and waits for your yes before moving anything. |
+| `brain-advisor` | Runs one seat from your advisory bench, so `brain-advisor-board` can run two to four seats side by side. |
+| `brain-pulse` | Refreshes the Recent Activity and Health sections of a person, company or project note, with sources. |
 
 ## Usage log
 

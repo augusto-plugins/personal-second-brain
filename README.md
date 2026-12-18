@@ -25,6 +25,24 @@ Your brain is a folder of plain text notes on your own computer. You own it. Not
 | **Friday** | Runs your weekly review across the week's notes, meetings and open loops. |
 | **Always** | Keeps your action list ranked, your open threads aged, and your dashboards current. |
 
+## Start with your guide
+
+Not sure what to do next? Ask: **"What can you do?"** Your guide tells you in plain words what your brain can do, points you to the right routine for what you want, and suggests what to do next based on what is already set up. When you set up your brain, Claude asks if you want to give your guide a name, like Sage or Penny. Skip it if you would rather not; you can name it later.
+
+## Helpers that work on their own
+
+Besides the routines you ask for, five agents do background work and report back. They suit jobs that repeat or can run side by side. None of them sends or posts anything for you, and each one works only inside your own notes.
+
+| Agent | What it does |
+|---|---|
+| **Capturer** | Pulls in your new meetings, labeled email, saved Slack messages and followed CRM records, read only, never the same item twice. |
+| **Thread keeper** | Keeps your open loops aging and your to-do list ranked. Never checks off a task for you. |
+| **Gardener** | Sweeps your brain weekly for stale projects and loose ends, then writes one cleanup plan and waits for your yes before moving anything. |
+| **Advisor** | Runs one seat from your advisory bench, so a board can run several seats side by side. |
+| **Pulse** | Refreshes the note on a person, company or project with what is new and how it is going, with sources. |
+
+Ask your guide to start one, or put it on a schedule. Try the capturer and the gardener on a small test folder first, because they write into your notes.
+
 ## What it does for your people
 
 A brain gets more valuable when the right people can see the right slice of it. Personal Second Brain can publish a safe, redacted slice of your brain to someone you name, say Mary on your team, and keep it fresh. She sees what she needs to move work forward. You decide what is shared, and everything else stays private. When someone shares a slice with you, the plugin files it beside your own notes, clearly separate.
@@ -35,7 +53,7 @@ Sharing is optional. Start with a brain that only you use, and add people when y
 
 You need the Claude desktop app on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
 
-1. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
+1. Open Claude. Go to **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
 2. Enter `augusto-plugins/marketplace`, Augusto's plugin marketplace. Leave **Sync automatically** on and click **Sync**.
 3. Click **Add** next to **Personal Second Brain**.
 4. Claude shows **This plugin includes local MCP servers**. That is the sharing engine, and it runs only on your computer. Click **Continue**.
@@ -65,8 +83,15 @@ The steps for both are in [Install from your own marketplace](INSTALL.md#install
 3. Say: **"Help me set up a second brain."** Claude asks four short questions and builds the structure.
 4. Say: **"Activate my brain."** Claude walks you through the parts that make it yours: one area for each business plus one for your personal life, what matters in each, your schedule and your dashboards. Pause and pick it back up whenever you like.
 5. Tomorrow morning, say: **"Give me my daily brief."**
+6. Any time you are not sure what to do next, say: **"What can you do?"**
 
 Already have a folder full of notes? Connect it and say **"Convert my notes into a second brain."** Nothing is deleted. Claude proposes a plan and moves files only after you agree.
+
+## Go deeper with AI activation
+
+Your brain is where AI starts working for you. If you want to take that further across your whole team, Augusto helps mid-market companies put AI to work for their people. See where it would help most.
+
+<a href="https://augusto.digital/start/"><img src="assets/btn-assessment.png" alt="Get Your AI Assessment" height="56" /></a>
 
 ## Put it to work for a team or a class
 

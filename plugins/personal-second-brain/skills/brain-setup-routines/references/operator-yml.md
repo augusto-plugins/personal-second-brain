@@ -30,6 +30,7 @@ version: 3
 principal:
   name: ""            # who this brain works for
   role: ""            # their role, in their own words
+guide_name: ""             # optional: the name the owner gave their guide (brain-guide); "" means none chosen
 cadence:
   daily_brief: morning     # morning | on-demand
   evening_wrap: on         # on | off
@@ -71,6 +72,12 @@ class:                     # set only when the tools came through a class or wor
 - **`principal.role`**: their role, in their own words, not a normalized job
   title. "I run a small landscaping crew" is a fine value; do not rewrite it
   into "Owner/Operator" or any other canonical form.
+- **`guide_name`**: optional. The short name the owner gave their guide, such
+  as "Sage", exactly as they said it. `""` means no name was chosen, and a
+  file with no `guide_name` key is the same thing. It is written by
+  `brain-setup-routines` (folded into the first interview question) or by
+  `brain-guide` when the owner names the guide later. It does not change
+  `version`: readers treat a missing key as `""`.
 - **`cadence.daily_brief`**: `morning` if the owner wants a daily brief
   produced each morning, `on-demand` if they only want one when they ask.
   There is no time-of-day value here; V1 has no scheduler of its own, so this

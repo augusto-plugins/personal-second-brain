@@ -128,7 +128,7 @@ locations by these names rather than inventing its own.
 | `daily_notes` | The folder holding one note per day, if the owner keeps them. |
 | `dashboards` | The folder holding live, agent-refreshed snapshot notes, or "none" if there isn't one. |
 | `templates` | The folder holding reusable note structures. |
-| `operator_config` | The parsed contents of `operator.yml`, or "none" if it hasn't been set up. |
+| `operator_config` | The parsed contents of `operator.yml`, or "none" if it hasn't been set up. This includes the optional `guide_name` (the name the owner gave their guide); a file without it reads as an empty name. |
 | `quiet_zones` | The list of paths every skill must never read, list, or summarize; empty if there's no operator config yet. |
 
 ## Examples

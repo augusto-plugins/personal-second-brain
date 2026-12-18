@@ -6,7 +6,7 @@
 
 ## What you are installing
 
-One plugin for Claude, **Personal Second Brain**. It sets up your brain and keeps it organized, runs it day to day (a morning brief, an evening wrap, inbox triage, your action list, and a weekly review), and can later share safe slices of it with people you name.
+One plugin for Claude, **Personal Second Brain**. It sets up your brain and keeps it organized, runs it day to day (a morning brief, an evening wrap, inbox triage, your action list, and a weekly review), and can later share safe slices of it with people you name. It also comes with a guide you can ask "What can you do?" at any time, and five agents that do background work for you.
 
 Your brain is a folder of plain text notes on your own computer. You own it. Nothing leaves your computer unless you set up sharing yourself.
 
@@ -22,7 +22,7 @@ Your brain is a folder of plain text notes on your own computer. You own it. Not
 
 Personal Second Brain installs from Augusto's public plugin marketplace, `augusto-plugins/marketplace`, so new versions come to you through Claude.
 
-1. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
+1. Open Claude. Go to **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
 2. Enter `augusto-plugins/marketplace`. Leave **Sync automatically** switched on (it starts on), then click **Sync**. If Claude asks, choose **Connect GitHub** and sign in.
 3. Click **Add** next to **Personal Second Brain**.
 4. Claude shows **This plugin includes local MCP servers** and warns that installing grants access to your computer. That is the sharing engine, and it runs only on your computer. Click **Continue**.
@@ -32,7 +32,7 @@ Personal Second Brain installs from Augusto's public plugin marketplace, `august
 1. Make an empty folder for your brain, for example `Documents/Personal Brain`.
 2. In the Claude desktop app, open **Cowork** and connect that folder.
 3. Say: **"Help me set up a second brain."** Claude asks four short questions and builds the folder structure for you.
-4. Then say: **"Set me up as the operator of this brain."** Claude asks about your routines. When it asks for a class code, say you do not have one.
+4. Then say: **"Set me up as the operator of this brain."** Claude asks about your routines, and whether you want to give your guide a name, like Sage or Penny. Skip the name if you would rather not. When it asks for a class code, say you do not have one.
 5. Then say: **"Activate my brain."** Claude walks you through five steps you can pause between: one area for each business plus one for your personal life, what matters in each, your tools (optional, read only), your schedule, and your dashboards. Now or later is fine. Say **"Continue activating my brain"** to pick up where you left off.
 
 Already have a folder full of notes? Connect that folder instead and say: **"Convert my notes into a second brain."** Nothing is deleted; Claude proposes a plan and moves files only after you agree.
@@ -48,9 +48,16 @@ Already have a folder full of notes? Connect that folder instead and say: **"Con
 - Want the brief to arrive by itself? Activation sets that up with you. To do it by hand, click **Scheduled** in Claude Desktop, then **New task**, then **Create with Claude**, and say: **"Schedule a task called Morning brief. Run it every weekday at 7:30am in my brain folder. The instructions are: Give me my daily brief."** Click **Run now** once and allow what it asks. Your computer must be awake and Claude open at that time.
 - Away from your desk? Make your brain a project once (**Projects**, **+**, **Use an existing folder**). Then **Dispatch**, on your computer or in the Claude mobile app, runs brain work in the background: **"In my My Brain project, capture this meeting."** Pro and Max plans today.
 
+## Your guide and your agents
+
+- Not sure where to start, or what to do next? Say: **"What can you do?"** Your guide answers in plain words, points you to the right routine, and suggests one next step. If you named it during setup, it answers to that name. If you did not, it offers once to take a name.
+- Five agents work on their own and report back: a **capturer** that pulls in new meetings, email and saved messages; a **thread keeper** that keeps your open loops and to-do list ranked; a **gardener** that writes a weekly cleanup plan and waits for your yes; an **advisor** that runs one seat of your advisory bench; and a **pulse** that refreshes the note on a person, company or project. None of them sends or posts anything for you.
+- Ask your guide to start one, for example **"Tidy my brain"** for the gardener or **"Capture from my tools"** for the capturer. Agents can run on a schedule too.
+- The capturer and the gardener write into your notes. Try them once on a small test folder before you let them run on their own.
+
 ## Updating
 
-- New versions come through Claude, but not always right away. To check now, go to **Customize**, then **Plugins**, then **Add**, then **Manage marketplaces**, open the menu next to `augusto`, and choose **Check for updates**.
+- New versions come through Claude, but not always right away. To check now, go to **Plugins**, then **Add**, then **Manage marketplaces**, open the menu next to `augusto`, and choose **Check for updates**.
 - Added `augusto-plugins/personal-second-brain` as your marketplace when the plugin first launched? It keeps working and keeps getting updates, so you do not need to switch.
 - Had Personal Second Brain Builder and Operator from before version 2.0.0? Claude removes them when it picks up 2.0.0: click **Add** next to **Personal Second Brain** to install the one that replaces them. Your notes are not touched.
 

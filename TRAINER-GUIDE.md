@@ -60,6 +60,22 @@ Segment F beats the most common failure after a class: routines that fade. A rou
 
 Operator setup ends with Claude offering to put the brain to work. That is activation: five steps the owner can pause between, covering domains (one area per business plus personal), context about the owner and each domain, optional tools, the rest of the schedule, and dashboards with an Obsidian walkthrough. The context step takes as long as each attendee wants to talk, so in class, have the room say not yet and keep moving. Activation is homework for day one. If you have time, start it in class and stop after the first step, the domains; attendees finish at home with "Continue activating my brain." Tell them to mention the morning brief they scheduled in class when activation reaches the schedule step, so they do not end up with two.
 
+## Teaching the guide and the agents
+
+Teach the guide first. It is the one thing every attendee should remember: when they are lost, they say **"What can you do?"** and it tells them what fits and what to do next. During operator setup, Claude asks if they want to name their guide. Let them. A named guide gets used more than an anonymous one. Skipping is fine; the guide offers once to take a name later.
+
+The five agents are background helpers: the capturer, the thread keeper, the gardener, the advisor and the pulse. Say it in plain words: a routine is something you ask for, and an agent is a helper that works on its own and reports back. Agents run unattended, which is their value and their risk. The capturer and the gardener write into notes, so attendees should try them on a real brain, with something real in it, before they put them on a schedule. The gardener writes a plan and waits for a yes. The capturer only adds new notes. Neither sends anything.
+
+**A suggested first-session script (15 minutes, after operator setup)**
+
+1. Everyone says **"What can you do?"** and reads the answer. Ask what surprised them.
+2. Everyone says what they want in their own words, for example "I keep losing track of follow-ups," and lets the guide point them to the fit.
+3. Everyone runs the one routine the guide suggested.
+4. Demo the gardener on your own brain on the projector: **"Tidy my brain."** Show the plan table. Point out that nothing moved, and say yes to one row.
+5. Close: agents work on their own, so each attendee tries the capturer and the gardener on their real brain this week, then decides what to put on a schedule.
+
+In week one, ask what the guide suggested and whether the gardener's plan made sense. An attendee who never meets the agents is leaving most of the brain unused.
+
 ## Schedules keep the brain alive
 
 A scheduled task in Claude Desktop runs a routine at a set time without the owner asking. For a brain, three of them are enough: the morning brief on weekdays, the evening wrap on weekdays for those who want it, and the weekly review on Friday or Sunday. Use the times each attendee gave in operator setup.
@@ -99,7 +115,7 @@ Four rules make the difference between a room that finishes and a room that stal
 
 | What the attendee sees | Likely cause | Fix |
 |---|---|---|
-| Plugin not in the list after install. | The plugin is off, or Claude needs a restart. | Customize, then Plugins, turn it on. Else quit and reopen Claude and add it again. |
+| Plugin not in the list after install. | The plugin is off, or Claude needs a restart. | Open Plugins and turn it on. Else quit and reopen Claude and add it again. |
 | Claude cannot add the marketplace. | The attendee's company plan blocks outside marketplaces. | Ask their Claude admin to allow the marketplace, then add it again. Until then, they can follow along on the projector. |
 | "Cannot install plugins." | Free Claude plan. | Upgrade to Pro or higher. There is no workaround. |
 | No Cowork in Claude Desktop. | Old Claude Desktop, or a plan without it. | Update Claude Desktop. Check the plan. |
@@ -113,6 +129,8 @@ Four rules make the difference between a room that finishes and a room that stal
 | A scheduled task never ran. | The computer was asleep or Claude was closed at that time, or the task has no folder. | It catches up once on return. Move the time to when they are at the desk. Edit the task and check the brain folder is set. |
 | The attendee stopped partway through activation. | Expected. It is built to pause between steps. | "Continue activating my brain." It resumes at the first unticked step in `Dashboards/Getting Started.md`. |
 | Two morning briefs run each day. | The brief was scheduled by hand in class and again during activation. | Open **Scheduled** and delete one. |
+| The guide has no name, or the wrong one. | The attendee skipped the naming line, or wants to change it. | Tell the guide the name. It saves it. To change it later, run "Set me up as the operator of this brain." |
+| An agent changed notes the attendee did not expect. | The capturer adds new notes, and the gardener moves notes after a yes. | Check the archive and the new notes. Nothing is deleted. Next time, read the gardener's plan before saying yes. |
 | Claude says a tool is not connected. | The attendee said yes to a tool that has no connection in Claude yet. | Claude names the connection it needs. Add it, then "Continue activating my brain." Or skip it; every routine works from the notes alone. |
 
 ## The receipt
@@ -154,6 +172,10 @@ What a working brain looks like in the log: a daily brief most weekdays, an inbo
 - *Share a slice*: a redacted, live copy of part of the brain for a named person. Advanced; not for the first class.
 - *Connect a share*: receive someone else's shared slice into your own brain.
 
+**Find your way**
+
+- *The guide*: answers "What can you do?", points to the right routine, and suggests the next step. The owner can name it during operator setup.
+
 **Run it day to day**
 
 - *Daily brief*: today's note with priorities, decisions due, stale projects and aging follow-ups, plus today's meetings when a calendar is connected.
@@ -166,6 +188,14 @@ What a working brain looks like in the log: a daily brief most weekdays, an inbo
 - *Weekly review*: one dated note with headlines, wins, losses, decisions and next week's setup.
 - *Capture this meeting*: pasted notes or a transcript become a filed meeting note with actions.
 - *Brief me on X*: what the brain knows about a project, area or person, with sources.
+
+**Five agents (helpers that work on their own)**
+
+- *Capturer*: pulls in new meetings, email, saved Slack messages and followed CRM records. Read only, never twice.
+- *Thread keeper*: ages the open loops and re-ranks the to-do list. Never checks off a task for the owner.
+- *Gardener*: a weekly cleanup plan for stale projects and loose ends. Waits for the owner's yes before moving anything.
+- *Advisor*: runs one seat from the advisory bench, so a board can run seats side by side.
+- *Pulse*: refreshes the note on a person, company or project, with sources.
 
 Everything runs from the owner's own files. Meetings, calendar, email, Slack and a CRM connect only when the owner says yes, one tool at a time, and only for reading. Nothing is sent anywhere.
 
@@ -185,28 +215,8 @@ Everything runs from the owner's own files. Meetings, calendar, email, Slack and
 | File the inbox | "Process my inbox." |
 | To-do list | "What's on my plate?" |
 | Open loops | "What am I forgetting?" |
-| End of week | "Run my weekly review." |
-| After a meeting | "Capture this meeting." |
-| One topic or person | "Brief me on [name]." or "Prep me for my meeting with [name]." |
-| A single note | "Where should this note go?" |
-| Reach the brain from a phone, or in the background | Under **Dispatch**, on desktop or in the mobile app: "In my My Brain project, brief me on [name]." |
-| Put a routine on a schedule | Under **Scheduled**, **New task**, **Create with Claude**: "Schedule a task called Morning brief. Run it every weekday at 7:30am in my brain folder. The instructions are: Give me my daily brief." |
-
-## Appendix: the phrases
-| To do this | Say this |
-|---|---|
-| Build a new brain | "Help me set up a second brain." |
-| Convert existing notes | "Convert my notes into a second brain." |
-| Set up the operator, or change a setting later | "Set me up as the operator of this brain." |
-| Put the brain to work | "Activate my brain." |
-| Pick up activation where you stopped | "Continue activating my brain." |
-| Pull in from connected tools | "Capture from my tools." |
-| Refresh the dashboards | "Refresh my dashboards." |
-| Morning | "Give me my daily brief." |
-| Evening | "Wrap up my day." |
-| File the inbox | "Process my inbox." |
-| To-do list | "What's on my plate?" |
-| Open loops | "What am I forgetting?" |
+| Find your way, or the next step | "What can you do?" or the guide's name |
+| Weekly cleanup | "Tidy my brain." |
 | End of week | "Run my weekly review." |
 | After a meeting | "Capture this meeting." |
 | One topic or person | "Brief me on [name]." or "Prep me for my meeting with [name]." |

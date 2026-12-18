@@ -68,7 +68,11 @@ answer lands in):
 1. **"Who is this brain for, and what's your role?"** Take the answer as
    given, in the owner's own words. This becomes `principal.name` and
    `principal.role`. Do not normalize a casual description of their work
-   into a formal job title.
+   into a formal job title. In the same turn, add one optional line: "Want
+   to give your guide a name? Anything works, like Sage or Penny. Skip it if
+   you'd rather not." The answer becomes `guide_name`; a skip leaves it `""`.
+   The guide is `brain-guide`, the front door the owner can ask "what can you
+   do?" at any time. This is part of question 1, not a seventh question.
 2. **"What projects or areas matter most right now?"** Take whatever they
    name, matched later against the vault's real Areas and Projects. This
    becomes `focus.areas` and `focus.projects`. A short list or even a single
@@ -105,7 +109,7 @@ answer lands in):
 
 Assemble the six answers into the shape `references/operator-yml.md`
 defines, then read it back to the owner in plain language before writing
-anything: their name and role, their focus list, their chosen cadence, the
+anything: their name and role, the guide's name (or "no name yet"), their focus list, their chosen cadence, the
 folders they marked private, which tools they said they use, and their class
 code, or "no class". This is a propose-then-confirm step, not a formality;
 wait for a clear yes before writing. If they correct something, update the
@@ -158,7 +162,7 @@ placeholder, not a report.
 It's always safe to run this again. On a re-run, read the existing
 `operator.yml` (from `operator_config` on the map) instead of starting from
 blank defaults, and say plainly what's already on file. Ask the owner which
-of the six answers they want to change; walk only those, in the same
+of the six answers they want to change (the guide's name belongs to the first); walk only those, in the same
 one-at-a-time, plain-language style, leaving the rest untouched. Read the
 full resulting configuration back for confirmation exactly as in a first
 run, then rewrite `operator.yml` in place. A re-run never duplicates the
@@ -167,7 +171,8 @@ file, never appends a second copy of any block, and never re-scaffolds
 
 A re-run never rewrites `class.joined`. If the existing file is `version: 1`
 (no `class` block), ask question 6 once and write the file back as
-`version: 2`; otherwise ask it only if the owner wants to change it. A re-run
+`version: 2`; otherwise ask it only if the owner wants to change it. A file with
+no `guide_name` is still valid; on a re-run, offer the naming line once. A re-run
 keeps the `sources` and `schedules` blocks exactly as they are, never
 lowers a `version: 3` file, and never changes a pack that reads `connected`
 unless the owner says they stopped using that tool (then it becomes `none`
