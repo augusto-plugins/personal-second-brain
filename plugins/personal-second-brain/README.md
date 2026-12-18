@@ -62,6 +62,16 @@ Get answers out of the brain.
 |---|---|
 | `brain-ask-topic` | Answers "what's happening with X" and preps meetings from your own brain and, when you connect one, your company's Second Brain, in one reply: recent meetings, decisions and open items with links to every source, what neither brain knows, and next moves with an owner so "do it" or "hand it to [name]" works. Never sends anything. |
 
+### Advise
+
+Build an advisory board from the experts whose thinking you trust.
+
+| Skill | What it does |
+|---|---|
+| `brain-advisor-build` | Builds an advisor from a real person's public work: a root note, corpus notes with verified quotes and a fidelity rating, a doctrine and decision lenses, then seats it on the advisory board of the area it serves. Never invents a quote. |
+| `brain-advisor-ask` | Asks one advisor for counsel, writes its dated memo for the area it serves, or refreshes it with the person's new material. Cites its sources and labels its own inferences. Never sends anything. |
+| `brain-advisor-board` | Convenes two to four advisors on one issue, or puts two into a debate, then lays out where they agree, the real trade-offs and a chair's recommendation. |
+
 ### Share
 
 Publish a safe slice to someone, and receive theirs.
@@ -146,7 +156,9 @@ a Claude Code user has Node already. The engine is one committed file
 `npm install` and nothing to set up first. Its commands (`publish-brain`,
 `check-engine`, `install-engine`, `verify-parity`) are subcommands of that file
 and run from any terminal, PowerShell included. CI runs the engine's tests, the
-bundled server over stdio, and an install-and-check on Windows, macOS and Linux.
+bundled server over stdio, and an install-and-check on Windows, macOS and Linux. The
+engine's source, tests and build files stay in the source repository; only the
+bundle ships with the plugin.
 
 ## Scope
 

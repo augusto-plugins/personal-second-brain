@@ -36,18 +36,27 @@ Sharing is optional. Start with a brain that only you use, and add people when y
 You need the Claude desktop app on a paid plan: Pro, Max, Team or Enterprise. Plugins are not available on the free plan.
 
 1. Open Claude. Go to **Customize**, then **Plugins**, then **Add**, then **Add marketplace**, then **Add from a repository**.
-2. Enter `augusto-plugins/personal-second-brain`. Leave **Sync automatically** on and click **Sync**.
+2. Enter `augusto-plugins/marketplace`, Augusto's plugin marketplace. Leave **Sync automatically** on and click **Sync**.
 3. Click **Add** next to **Personal Second Brain**.
 4. Claude shows **This plugin includes local MCP servers**. That is the sharing engine, and it runs only on your computer. Click **Continue**.
 
 **In Claude Code:**
 
 ```
-/plugin marketplace add augusto-plugins/personal-second-brain
-/plugin install personal-second-brain@personal-brain
+/plugin marketplace add augusto-plugins/marketplace
+/plugin install personal-second-brain@augusto
 ```
 
 New versions come to you through Claude. The full steps, including how to check for updates, are in [INSTALL.md](INSTALL.md).
+
+### Prefer your own marketplace?
+
+Want to control which version you run, or offer the plugin to everyone at your company? Install it from a marketplace you own instead. There are two ways:
+
+- **Make a private copy of Augusto's marketplace.** Import `augusto-plugins/marketplace` into your own GitHub account or organization at [github.com/new/import](https://github.com/new/import) and choose **Private**. Then add your copy in step 2 above, or have your Claude admin sync it as your company's marketplace. Use a copy, not a fork: GitHub does not let a fork of a public repository be private, and Claude accepts only a private or internal repository as a company marketplace.
+- **Add the plugin to a marketplace you already run.** It takes one entry in that marketplace's `marketplace.json`.
+
+The steps for both are in [Install from your own marketplace](INSTALL.md#install-from-your-own-marketplace).
 
 ## Get started in 15 minutes
 

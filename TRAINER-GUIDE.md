@@ -15,7 +15,7 @@ The class produces two things for every attendee: a brain running on their own c
 These are requests, not license terms. They help people find the original and get help when they need it.
 
 - Call it Personal Second Brain by Augusto, and link to [augusto.digital](https://augusto.digital) in your materials.
-- Install from the official marketplace, `augusto-plugins/personal-second-brain`, so attendees get updates and the latest fixes.
+- Install from Augusto's official marketplace, `augusto-plugins/marketplace`, so attendees get updates and the latest fixes.
 - If you change the plugin, give your version a different name, so nobody mistakes it for the original. The Augusto name and logo are not covered by the license.
 - Send problems in the plugin itself to support@augustodigital.com, so everyone gets the fix.
 
